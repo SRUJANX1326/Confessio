@@ -1,0 +1,4 @@
+====> Go to supabase and create a new project and run the schema.sql in the SQL Editor
+====> Go to src/supabaseClient.js and set up the DB_URL and the DB_ANON_KEY
+====> npm install (in src)
+====> npm start (in src)
